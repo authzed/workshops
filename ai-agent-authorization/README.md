@@ -1,5 +1,8 @@
 # AI Agent Authorization Workshop using SpiceDB, Pinecone, and OpenAI
 
+> [!WARNING]
+> **This workshop is archived** and no longer maintained. For a current workshop on authorization for AI agents and RAG, see [Building Authorization for Agentic RAG Systems](https://github.com/authzed/workshops/tree/main/agentic-rag-authorization).
+
 This demo shows how to build a secure Retrieval-Augmented Generation (RAG) pipeline where AI Agents can only access documents they are authorized for. Authorization decisions are enforced by SpiceDB.
 
 **Last updated**: Jun 16, 2025
